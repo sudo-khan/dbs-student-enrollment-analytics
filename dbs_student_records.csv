@@ -1,0 +1,601 @@
+Student_ID,Faculty,Residency,GPA,Tuition_Fee_EUR,Retention_Risk
+DBS-202600,School of Business,Non-EU (International),3.42,13500,Low
+DBS-202601,School of Business,EU / Irish,3.86,7500,Low
+DBS-202602,School of Business,Non-EU (International),3.89,13500,Low
+DBS-202603,School of Business,Non-EU (International),3.48,13500,Low
+DBS-202604,School of Law,EU / Irish,2.87,7500,Low
+DBS-202605,School of Business,Non-EU (International),2.87,13500,Low
+DBS-202606,Department of Computing,EU / Irish,2.59,7500,Medium
+DBS-202607,School of Business,EU / Irish,3.26,7500,Low
+DBS-202608,Department of Computing,Non-EU (International),3.13,13500,Low
+DBS-202609,Department of Computing,EU / Irish,2.39,7500,Medium
+DBS-202610,Department of Computing,EU / Irish,2.8,7500,Low
+DBS-202611,Department of Computing,EU / Irish,2.95,7500,Low
+DBS-202612,School of Business,Non-EU (International),3.51,13500,Low
+DBS-202613,School of Business,Non-EU (International),2.49,13500,Medium
+DBS-202614,Department of Computing,EU / Irish,3.47,7500,Low
+DBS-202615,School of Business,EU / Irish,3.19,7500,Low
+DBS-202616,School of Business,EU / Irish,2.36,7500,Medium
+DBS-202617,School of Law,EU / Irish,2.74,7500,Medium
+DBS-202618,School of Business,Non-EU (International),3.26,13500,Low
+DBS-202619,School of Business,Non-EU (International),2.91,13500,Low
+DBS-202620,School of Law,EU / Irish,3.62,7500,Low
+DBS-202621,School of Law,EU / Irish,3.57,7500,Low
+DBS-202622,School of Business,EU / Irish,3.27,7500,Low
+DBS-202623,School of Business,EU / Irish,3.59,7500,Low
+DBS-202624,School of Business,EU / Irish,3.51,7500,Low
+DBS-202625,School of Law,Non-EU (International),3.78,13500,Low
+DBS-202626,School of Business,Non-EU (International),3.28,13500,Low
+DBS-202627,School of Law,Non-EU (International),3.87,13500,Low
+DBS-202628,Department of Computing,EU / Irish,3.14,7500,Low
+DBS-202629,School of Business,Non-EU (International),2.95,13500,Low
+DBS-202630,Arts & Social Science,EU / Irish,3.84,7500,Low
+DBS-202631,School of Business,EU / Irish,2.84,7500,Low
+DBS-202632,School of Business,EU / Irish,3.56,7500,Low
+DBS-202633,School of Law,EU / Irish,3.26,7500,Low
+DBS-202634,School of Law,Non-EU (International),2.75,13500,Medium
+DBS-202635,School of Business,EU / Irish,2.94,7500,Low
+DBS-202636,School of Law,Non-EU (International),3.1,13500,Low
+DBS-202637,Department of Computing,EU / Irish,2.98,7500,Low
+DBS-202638,School of Business,EU / Irish,3.02,7500,Low
+DBS-202639,Department of Computing,Non-EU (International),3.3,13500,Low
+DBS-202640,School of Business,Non-EU (International),2.14,13500,High
+DBS-202641,School of Business,EU / Irish,3.09,7500,Low
+DBS-202642,Department of Computing,Non-EU (International),3.0,13500,Low
+DBS-202643,School of Business,Non-EU (International),3.25,13500,Low
+DBS-202644,Arts & Social Science,EU / Irish,3.67,7500,Low
+DBS-202645,School of Business,Non-EU (International),3.48,13500,Low
+DBS-202646,School of Business,Non-EU (International),3.39,13500,Low
+DBS-202647,School of Business,Non-EU (International),4.0,13500,Low
+DBS-202648,School of Business,EU / Irish,3.15,7500,Low
+DBS-202649,Department of Computing,EU / Irish,2.85,7500,Low
+DBS-202650,Department of Computing,EU / Irish,2.57,7500,Medium
+DBS-202651,Department of Computing,EU / Irish,3.34,7500,Low
+DBS-202652,Arts & Social Science,EU / Irish,2.71,7500,Medium
+DBS-202653,Arts & Social Science,Non-EU (International),2.94,13500,Low
+DBS-202654,School of Business,Non-EU (International),3.21,13500,Low
+DBS-202655,Department of Computing,EU / Irish,3.75,7500,Low
+DBS-202656,School of Business,Non-EU (International),3.23,13500,Low
+DBS-202657,School of Business,EU / Irish,3.49,7500,Low
+DBS-202658,Department of Computing,Non-EU (International),3.23,13500,Low
+DBS-202659,Department of Computing,EU / Irish,3.27,7500,Low
+DBS-202660,School of Business,Non-EU (International),3.25,13500,Low
+DBS-202661,School of Business,EU / Irish,2.74,7500,Medium
+DBS-202662,Department of Computing,Non-EU (International),2.5,13500,Medium
+DBS-202663,Department of Computing,EU / Irish,3.43,7500,Low
+DBS-202664,School of Business,Non-EU (International),3.58,13500,Low
+DBS-202665,Department of Computing,Non-EU (International),3.31,13500,Low
+DBS-202666,School of Business,EU / Irish,2.66,7500,Medium
+DBS-202667,Arts & Social Science,EU / Irish,2.69,7500,Medium
+DBS-202668,School of Law,Non-EU (International),3.11,13500,Low
+DBS-202669,Department of Computing,Non-EU (International),3.83,13500,Low
+DBS-202670,School of Business,Non-EU (International),2.56,13500,Medium
+DBS-202671,Arts & Social Science,Non-EU (International),3.34,13500,Low
+DBS-202672,Arts & Social Science,EU / Irish,3.34,7500,Low
+DBS-202673,Arts & Social Science,Non-EU (International),3.06,13500,Low
+DBS-202674,School of Business,EU / Irish,2.88,7500,Low
+DBS-202675,School of Business,Non-EU (International),3.53,13500,Low
+DBS-202676,Arts & Social Science,Non-EU (International),2.66,13500,Medium
+DBS-202677,Department of Computing,Non-EU (International),3.18,13500,Low
+DBS-202678,School of Business,Non-EU (International),3.28,13500,Low
+DBS-202679,Department of Computing,Non-EU (International),3.38,13500,Low
+DBS-202680,School of Business,EU / Irish,3.36,7500,Low
+DBS-202681,School of Law,Non-EU (International),3.36,13500,Low
+DBS-202682,Department of Computing,Non-EU (International),3.39,13500,Low
+DBS-202683,Department of Computing,Non-EU (International),3.67,13500,Low
+DBS-202684,School of Law,EU / Irish,2.71,7500,Medium
+DBS-202685,Department of Computing,EU / Irish,2.98,7500,Low
+DBS-202686,Department of Computing,Non-EU (International),3.44,13500,Low
+DBS-202687,School of Business,EU / Irish,2.29,7500,High
+DBS-202688,School of Law,EU / Irish,3.13,7500,Low
+DBS-202689,School of Law,EU / Irish,2.56,7500,Medium
+DBS-202690,Department of Computing,EU / Irish,3.12,7500,Low
+DBS-202691,Department of Computing,Non-EU (International),2.77,13500,Medium
+DBS-202692,Department of Computing,Non-EU (International),2.09,13500,High
+DBS-202693,School of Law,EU / Irish,3.19,7500,Low
+DBS-202694,Department of Computing,EU / Irish,3.35,7500,Low
+DBS-202695,Department of Computing,EU / Irish,3.53,7500,Low
+DBS-202696,School of Business,EU / Irish,3.98,7500,Low
+DBS-202697,Department of Computing,EU / Irish,3.3,7500,Low
+DBS-202698,Arts & Social Science,Non-EU (International),4.0,13500,Low
+DBS-202699,Department of Computing,EU / Irish,3.62,7500,Low
+DBS-202700,School of Business,Non-EU (International),3.32,13500,Low
+DBS-202701,Department of Computing,EU / Irish,3.49,7500,Low
+DBS-202702,Department of Computing,Non-EU (International),2.97,13500,Low
+DBS-202703,School of Business,Non-EU (International),2.48,13500,Medium
+DBS-202704,Department of Computing,EU / Irish,3.82,7500,Low
+DBS-202705,Department of Computing,Non-EU (International),2.38,13500,Medium
+DBS-202706,Department of Computing,EU / Irish,3.2,7500,Low
+DBS-202707,School of Business,Non-EU (International),2.8,13500,Low
+DBS-202708,Arts & Social Science,Non-EU (International),3.89,13500,Low
+DBS-202709,Department of Computing,Non-EU (International),2.48,13500,Medium
+DBS-202710,Arts & Social Science,EU / Irish,3.24,7500,Low
+DBS-202711,School of Business,EU / Irish,2.79,7500,Medium
+DBS-202712,School of Law,EU / Irish,2.81,7500,Low
+DBS-202713,School of Business,Non-EU (International),3.52,13500,Low
+DBS-202714,Department of Computing,Non-EU (International),3.51,13500,Low
+DBS-202715,School of Business,EU / Irish,3.41,7500,Low
+DBS-202716,School of Law,Non-EU (International),3.09,13500,Low
+DBS-202717,School of Business,Non-EU (International),3.16,13500,Low
+DBS-202718,School of Business,Non-EU (International),2.99,13500,Low
+DBS-202719,School of Law,Non-EU (International),3.65,13500,Low
+DBS-202720,School of Business,Non-EU (International),3.75,13500,Low
+DBS-202721,School of Business,Non-EU (International),3.11,13500,Low
+DBS-202722,School of Business,EU / Irish,3.26,7500,Low
+DBS-202723,Arts & Social Science,Non-EU (International),3.03,13500,Low
+DBS-202724,Department of Computing,EU / Irish,2.6,7500,Medium
+DBS-202725,Department of Computing,Non-EU (International),2.49,13500,Medium
+DBS-202726,School of Law,Non-EU (International),3.09,13500,Low
+DBS-202727,School of Business,Non-EU (International),2.65,13500,Medium
+DBS-202728,Department of Computing,Non-EU (International),2.69,13500,Medium
+DBS-202729,School of Business,Non-EU (International),2.94,13500,Low
+DBS-202730,Department of Computing,EU / Irish,3.22,7500,Low
+DBS-202731,School of Business,Non-EU (International),2.85,13500,Low
+DBS-202732,Department of Computing,EU / Irish,2.38,7500,Medium
+DBS-202733,School of Law,Non-EU (International),2.4,13500,Medium
+DBS-202734,Arts & Social Science,Non-EU (International),2.74,13500,Medium
+DBS-202735,School of Law,Non-EU (International),2.99,13500,Low
+DBS-202736,Department of Computing,Non-EU (International),3.09,13500,Low
+DBS-202737,School of Business,Non-EU (International),2.6,13500,Medium
+DBS-202738,School of Business,EU / Irish,3.26,7500,Low
+DBS-202739,Department of Computing,Non-EU (International),2.69,13500,Medium
+DBS-202740,Arts & Social Science,EU / Irish,3.45,7500,Low
+DBS-202741,School of Business,Non-EU (International),2.9,13500,Low
+DBS-202742,School of Business,Non-EU (International),3.21,13500,Low
+DBS-202743,School of Business,Non-EU (International),3.11,13500,Low
+DBS-202744,Arts & Social Science,Non-EU (International),3.83,13500,Low
+DBS-202745,Department of Computing,Non-EU (International),3.58,13500,Low
+DBS-202746,Department of Computing,Non-EU (International),4.0,13500,Low
+DBS-202747,School of Business,EU / Irish,2.7,7500,Medium
+DBS-202748,Department of Computing,EU / Irish,2.72,7500,Medium
+DBS-202749,Arts & Social Science,Non-EU (International),3.18,13500,Low
+DBS-202750,Department of Computing,Non-EU (International),3.58,13500,Low
+DBS-202751,Department of Computing,EU / Irish,2.81,7500,Low
+DBS-202752,Arts & Social Science,Non-EU (International),2.44,13500,Medium
+DBS-202753,Arts & Social Science,Non-EU (International),4.0,13500,Low
+DBS-202754,School of Business,EU / Irish,3.69,7500,Low
+DBS-202755,Arts & Social Science,EU / Irish,2.87,7500,Low
+DBS-202756,Department of Computing,EU / Irish,3.04,7500,Low
+DBS-202757,Department of Computing,EU / Irish,3.72,7500,Low
+DBS-202758,School of Business,Non-EU (International),3.1,13500,Low
+DBS-202759,School of Law,Non-EU (International),3.12,13500,Low
+DBS-202760,School of Law,EU / Irish,2.57,7500,Medium
+DBS-202761,Arts & Social Science,Non-EU (International),3.03,13500,Low
+DBS-202762,School of Business,Non-EU (International),2.33,13500,Medium
+DBS-202763,School of Business,Non-EU (International),3.74,13500,Low
+DBS-202764,Department of Computing,Non-EU (International),3.69,13500,Low
+DBS-202765,Department of Computing,Non-EU (International),3.13,13500,Low
+DBS-202766,School of Law,EU / Irish,3.42,7500,Low
+DBS-202767,Department of Computing,EU / Irish,3.78,7500,Low
+DBS-202768,School of Business,EU / Irish,3.63,7500,Low
+DBS-202769,School of Business,EU / Irish,2.22,7500,High
+DBS-202770,Arts & Social Science,EU / Irish,3.85,7500,Low
+DBS-202771,School of Business,Non-EU (International),3.14,13500,Low
+DBS-202772,School of Law,Non-EU (International),2.25,13500,High
+DBS-202773,Department of Computing,Non-EU (International),3.07,13500,Low
+DBS-202774,Department of Computing,EU / Irish,2.45,7500,Medium
+DBS-202775,School of Business,EU / Irish,3.43,7500,Low
+DBS-202776,School of Business,EU / Irish,3.28,7500,Low
+DBS-202777,School of Business,EU / Irish,2.63,7500,Medium
+DBS-202778,School of Law,Non-EU (International),2.61,13500,Medium
+DBS-202779,School of Business,EU / Irish,3.35,7500,Low
+DBS-202780,School of Business,EU / Irish,3.05,7500,Low
+DBS-202781,School of Business,EU / Irish,2.58,7500,Medium
+DBS-202782,Department of Computing,Non-EU (International),2.75,13500,Medium
+DBS-202783,School of Law,Non-EU (International),3.21,13500,Low
+DBS-202784,School of Business,EU / Irish,3.41,7500,Low
+DBS-202785,School of Business,EU / Irish,3.48,7500,Low
+DBS-202786,School of Business,Non-EU (International),2.34,13500,Medium
+DBS-202787,Department of Computing,Non-EU (International),3.78,13500,Low
+DBS-202788,School of Business,EU / Irish,3.39,7500,Low
+DBS-202789,Department of Computing,Non-EU (International),3.26,13500,Low
+DBS-202790,School of Business,EU / Irish,2.3,7500,Medium
+DBS-202791,School of Business,EU / Irish,3.2,7500,Low
+DBS-202792,School of Business,EU / Irish,2.78,7500,Medium
+DBS-202793,School of Business,Non-EU (International),2.56,13500,Medium
+DBS-202794,Department of Computing,Non-EU (International),3.1,13500,Low
+DBS-202795,School of Business,Non-EU (International),3.84,13500,Low
+DBS-202796,Department of Computing,Non-EU (International),2.58,13500,Medium
+DBS-202797,School of Business,EU / Irish,3.0,7500,Low
+DBS-202798,Department of Computing,Non-EU (International),2.4,13500,Medium
+DBS-202799,School of Business,EU / Irish,3.38,7500,Low
+DBS-202800,School of Business,EU / Irish,2.8,7500,Low
+DBS-202801,School of Business,Non-EU (International),2.67,13500,Medium
+DBS-202802,School of Business,Non-EU (International),3.24,13500,Low
+DBS-202803,School of Business,EU / Irish,3.07,7500,Low
+DBS-202804,Arts & Social Science,Non-EU (International),2.81,13500,Low
+DBS-202805,School of Business,Non-EU (International),3.48,13500,Low
+DBS-202806,Arts & Social Science,Non-EU (International),2.27,13500,High
+DBS-202807,School of Law,EU / Irish,3.37,7500,Low
+DBS-202808,School of Business,EU / Irish,2.29,7500,High
+DBS-202809,School of Business,Non-EU (International),3.12,13500,Low
+DBS-202810,School of Business,Non-EU (International),3.07,13500,Low
+DBS-202811,Department of Computing,EU / Irish,2.49,7500,Medium
+DBS-202812,School of Business,EU / Irish,3.6,7500,Low
+DBS-202813,School of Business,Non-EU (International),2.81,13500,Low
+DBS-202814,School of Law,Non-EU (International),2.0,13500,High
+DBS-202815,School of Business,Non-EU (International),2.7,13500,Medium
+DBS-202816,School of Law,Non-EU (International),3.29,13500,Low
+DBS-202817,Arts & Social Science,EU / Irish,2.8,7500,Low
+DBS-202818,School of Business,Non-EU (International),3.68,13500,Low
+DBS-202819,School of Business,Non-EU (International),3.23,13500,Low
+DBS-202820,School of Business,EU / Irish,3.3,7500,Low
+DBS-202821,Department of Computing,Non-EU (International),2.89,13500,Low
+DBS-202822,School of Business,Non-EU (International),3.7,13500,Low
+DBS-202823,Department of Computing,EU / Irish,2.9,7500,Low
+DBS-202824,Department of Computing,EU / Irish,3.11,7500,Low
+DBS-202825,School of Business,Non-EU (International),3.94,13500,Low
+DBS-202826,School of Business,Non-EU (International),3.22,13500,Low
+DBS-202827,School of Business,Non-EU (International),3.49,13500,Low
+DBS-202828,Department of Computing,EU / Irish,3.27,7500,Low
+DBS-202829,Department of Computing,Non-EU (International),2.89,13500,Low
+DBS-202830,School of Law,Non-EU (International),2.87,13500,Low
+DBS-202831,School of Business,Non-EU (International),2.68,13500,Medium
+DBS-202832,School of Business,Non-EU (International),3.34,13500,Low
+DBS-202833,School of Business,Non-EU (International),3.27,13500,Low
+DBS-202834,School of Business,Non-EU (International),2.97,13500,Low
+DBS-202835,School of Law,EU / Irish,2.61,7500,Medium
+DBS-202836,School of Business,Non-EU (International),3.53,13500,Low
+DBS-202837,Department of Computing,Non-EU (International),3.78,13500,Low
+DBS-202838,School of Business,EU / Irish,2.21,7500,High
+DBS-202839,Department of Computing,Non-EU (International),3.85,13500,Low
+DBS-202840,School of Business,Non-EU (International),4.0,13500,Low
+DBS-202841,School of Business,Non-EU (International),3.16,13500,Low
+DBS-202842,Arts & Social Science,Non-EU (International),3.34,13500,Low
+DBS-202843,Department of Computing,EU / Irish,3.21,7500,Low
+DBS-202844,Department of Computing,Non-EU (International),3.9,13500,Low
+DBS-202845,Arts & Social Science,Non-EU (International),2.84,13500,Low
+DBS-202846,Department of Computing,EU / Irish,3.13,7500,Low
+DBS-202847,Department of Computing,EU / Irish,3.65,7500,Low
+DBS-202848,School of Business,EU / Irish,2.59,7500,Medium
+DBS-202849,Department of Computing,Non-EU (International),2.27,13500,High
+DBS-202850,School of Business,EU / Irish,2.93,7500,Low
+DBS-202851,School of Business,Non-EU (International),3.93,13500,Low
+DBS-202852,School of Business,EU / Irish,2.0,7500,High
+DBS-202853,Arts & Social Science,EU / Irish,3.07,7500,Low
+DBS-202854,Department of Computing,Non-EU (International),2.97,13500,Low
+DBS-202855,School of Business,Non-EU (International),2.55,13500,Medium
+DBS-202856,Department of Computing,Non-EU (International),3.11,13500,Low
+DBS-202857,School of Business,Non-EU (International),3.09,13500,Low
+DBS-202858,School of Business,EU / Irish,3.08,7500,Low
+DBS-202859,Department of Computing,EU / Irish,2.83,7500,Low
+DBS-202860,School of Law,Non-EU (International),2.0,13500,High
+DBS-202861,Department of Computing,Non-EU (International),3.65,13500,Low
+DBS-202862,School of Business,EU / Irish,2.4,7500,Medium
+DBS-202863,Department of Computing,EU / Irish,2.71,7500,Medium
+DBS-202864,School of Business,EU / Irish,3.57,7500,Low
+DBS-202865,School of Business,EU / Irish,3.74,7500,Low
+DBS-202866,School of Business,Non-EU (International),2.84,13500,Low
+DBS-202867,Department of Computing,EU / Irish,3.34,7500,Low
+DBS-202868,School of Business,EU / Irish,3.46,7500,Low
+DBS-202869,School of Law,EU / Irish,3.32,7500,Low
+DBS-202870,Department of Computing,EU / Irish,3.4,7500,Low
+DBS-202871,School of Business,EU / Irish,2.95,7500,Low
+DBS-202872,School of Business,EU / Irish,3.26,7500,Low
+DBS-202873,Department of Computing,Non-EU (International),2.47,13500,Medium
+DBS-202874,School of Law,EU / Irish,2.75,7500,Medium
+DBS-202875,Department of Computing,EU / Irish,2.4,7500,Medium
+DBS-202876,Department of Computing,EU / Irish,2.06,7500,High
+DBS-202877,School of Business,Non-EU (International),3.95,13500,Low
+DBS-202878,School of Law,EU / Irish,3.08,7500,Low
+DBS-202879,School of Law,Non-EU (International),3.65,13500,Low
+DBS-202880,Department of Computing,EU / Irish,3.25,7500,Low
+DBS-202881,Department of Computing,EU / Irish,2.24,7500,High
+DBS-202882,School of Business,Non-EU (International),3.11,13500,Low
+DBS-202883,School of Business,EU / Irish,3.27,7500,Low
+DBS-202884,School of Business,Non-EU (International),3.2,13500,Low
+DBS-202885,School of Business,Non-EU (International),2.61,13500,Medium
+DBS-202886,Department of Computing,Non-EU (International),3.23,13500,Low
+DBS-202887,Department of Computing,Non-EU (International),3.59,13500,Low
+DBS-202888,School of Business,Non-EU (International),2.18,13500,High
+DBS-202889,Department of Computing,EU / Irish,2.46,7500,Medium
+DBS-202890,School of Business,Non-EU (International),3.19,13500,Low
+DBS-202891,School of Business,EU / Irish,2.72,7500,Medium
+DBS-202892,School of Business,EU / Irish,2.61,7500,Medium
+DBS-202893,Department of Computing,Non-EU (International),3.63,13500,Low
+DBS-202894,Department of Computing,Non-EU (International),2.67,13500,Medium
+DBS-202895,School of Business,EU / Irish,3.45,7500,Low
+DBS-202896,Department of Computing,EU / Irish,4.0,7500,Low
+DBS-202897,School of Business,Non-EU (International),3.05,13500,Low
+DBS-202898,School of Business,EU / Irish,3.08,7500,Low
+DBS-202899,Department of Computing,EU / Irish,3.99,7500,Low
+DBS-202900,School of Business,Non-EU (International),3.42,13500,Low
+DBS-202901,School of Business,Non-EU (International),3.59,13500,Low
+DBS-202902,School of Business,EU / Irish,3.06,7500,Low
+DBS-202903,School of Business,Non-EU (International),3.41,13500,Low
+DBS-202904,School of Law,Non-EU (International),3.38,13500,Low
+DBS-202905,Department of Computing,Non-EU (International),3.64,13500,Low
+DBS-202906,School of Business,Non-EU (International),3.31,13500,Low
+DBS-202907,School of Business,Non-EU (International),3.2,13500,Low
+DBS-202908,Arts & Social Science,EU / Irish,2.56,7500,Medium
+DBS-202909,Arts & Social Science,Non-EU (International),3.63,13500,Low
+DBS-202910,Arts & Social Science,Non-EU (International),3.11,13500,Low
+DBS-202911,School of Business,Non-EU (International),3.11,13500,Low
+DBS-202912,School of Business,Non-EU (International),2.88,13500,Low
+DBS-202913,School of Business,Non-EU (International),2.95,13500,Low
+DBS-202914,School of Business,Non-EU (International),3.01,13500,Low
+DBS-202915,Department of Computing,Non-EU (International),2.88,13500,Low
+DBS-202916,School of Business,Non-EU (International),3.23,13500,Low
+DBS-202917,School of Business,EU / Irish,3.54,7500,Low
+DBS-202918,School of Law,EU / Irish,3.14,7500,Low
+DBS-202919,Arts & Social Science,Non-EU (International),3.63,13500,Low
+DBS-202920,Arts & Social Science,EU / Irish,2.84,7500,Low
+DBS-202921,Department of Computing,Non-EU (International),3.8,13500,Low
+DBS-202922,School of Law,Non-EU (International),2.88,13500,Low
+DBS-202923,Department of Computing,Non-EU (International),3.83,13500,Low
+DBS-202924,School of Business,EU / Irish,2.43,7500,Medium
+DBS-202925,School of Business,EU / Irish,2.64,7500,Medium
+DBS-202926,School of Business,EU / Irish,3.08,7500,Low
+DBS-202927,School of Business,Non-EU (International),3.22,13500,Low
+DBS-202928,School of Business,Non-EU (International),3.59,13500,Low
+DBS-202929,Arts & Social Science,Non-EU (International),2.99,13500,Low
+DBS-202930,Department of Computing,EU / Irish,3.18,7500,Low
+DBS-202931,Department of Computing,Non-EU (International),3.35,13500,Low
+DBS-202932,School of Business,EU / Irish,2.79,7500,Medium
+DBS-202933,School of Law,EU / Irish,2.82,7500,Low
+DBS-202934,School of Business,Non-EU (International),3.81,13500,Low
+DBS-202935,Department of Computing,EU / Irish,2.81,7500,Low
+DBS-202936,School of Law,EU / Irish,3.2,7500,Low
+DBS-202937,Department of Computing,Non-EU (International),2.34,13500,Medium
+DBS-202938,School of Business,Non-EU (International),2.79,13500,Medium
+DBS-202939,School of Law,Non-EU (International),2.91,13500,Low
+DBS-202940,School of Law,Non-EU (International),3.43,13500,Low
+DBS-202941,School of Business,EU / Irish,4.0,7500,Low
+DBS-202942,School of Business,EU / Irish,3.08,7500,Low
+DBS-202943,School of Business,EU / Irish,4.0,7500,Low
+DBS-202944,Department of Computing,EU / Irish,3.09,7500,Low
+DBS-202945,Department of Computing,Non-EU (International),3.69,13500,Low
+DBS-202946,School of Law,EU / Irish,3.44,7500,Low
+DBS-202947,School of Business,Non-EU (International),4.0,13500,Low
+DBS-202948,School of Law,Non-EU (International),3.51,13500,Low
+DBS-202949,Department of Computing,Non-EU (International),3.35,13500,Low
+DBS-202950,Department of Computing,Non-EU (International),3.02,13500,Low
+DBS-202951,School of Business,Non-EU (International),3.17,13500,Low
+DBS-202952,School of Business,Non-EU (International),3.11,13500,Low
+DBS-202953,School of Business,EU / Irish,3.74,7500,Low
+DBS-202954,Department of Computing,Non-EU (International),2.42,13500,Medium
+DBS-202955,Department of Computing,Non-EU (International),3.47,13500,Low
+DBS-202956,School of Law,EU / Irish,3.22,7500,Low
+DBS-202957,Arts & Social Science,EU / Irish,3.89,7500,Low
+DBS-202958,Department of Computing,Non-EU (International),2.88,13500,Low
+DBS-202959,School of Business,Non-EU (International),3.2,13500,Low
+DBS-202960,School of Business,Non-EU (International),3.7,13500,Low
+DBS-202961,School of Business,Non-EU (International),2.34,13500,Medium
+DBS-202962,Arts & Social Science,Non-EU (International),2.82,13500,Low
+DBS-202963,School of Law,EU / Irish,3.29,7500,Low
+DBS-202964,School of Business,EU / Irish,3.88,7500,Low
+DBS-202965,Department of Computing,EU / Irish,3.07,7500,Low
+DBS-202966,School of Business,Non-EU (International),2.38,13500,Medium
+DBS-202967,School of Business,Non-EU (International),2.0,13500,High
+DBS-202968,Department of Computing,EU / Irish,3.22,7500,Low
+DBS-202969,Department of Computing,EU / Irish,2.82,7500,Low
+DBS-202970,Arts & Social Science,EU / Irish,3.43,7500,Low
+DBS-202971,Department of Computing,Non-EU (International),3.05,13500,Low
+DBS-202972,School of Business,EU / Irish,3.08,7500,Low
+DBS-202973,School of Law,EU / Irish,3.22,7500,Low
+DBS-202974,School of Business,EU / Irish,2.47,7500,Medium
+DBS-202975,School of Law,Non-EU (International),3.82,13500,Low
+DBS-202976,Arts & Social Science,EU / Irish,3.27,7500,Low
+DBS-202977,School of Law,Non-EU (International),3.33,13500,Low
+DBS-202978,School of Law,Non-EU (International),3.2,13500,Low
+DBS-202979,School of Law,Non-EU (International),3.45,13500,Low
+DBS-202980,School of Business,EU / Irish,2.76,7500,Medium
+DBS-202981,School of Business,Non-EU (International),4.0,13500,Low
+DBS-202982,School of Business,Non-EU (International),3.52,13500,Low
+DBS-202983,School of Business,Non-EU (International),2.77,13500,Medium
+DBS-202984,School of Business,EU / Irish,2.87,7500,Low
+DBS-202985,Department of Computing,EU / Irish,2.0,7500,High
+DBS-202986,Department of Computing,Non-EU (International),2.62,13500,Medium
+DBS-202987,School of Business,Non-EU (International),3.08,13500,Low
+DBS-202988,School of Business,Non-EU (International),3.85,13500,Low
+DBS-202989,Department of Computing,EU / Irish,3.54,7500,Low
+DBS-202990,School of Business,Non-EU (International),2.98,13500,Low
+DBS-202991,School of Business,EU / Irish,2.76,7500,Medium
+DBS-202992,School of Business,EU / Irish,4.0,7500,Low
+DBS-202993,School of Law,EU / Irish,3.42,7500,Low
+DBS-202994,School of Business,EU / Irish,3.8,7500,Low
+DBS-202995,School of Business,Non-EU (International),3.56,13500,Low
+DBS-202996,School of Business,Non-EU (International),3.45,13500,Low
+DBS-202997,Department of Computing,Non-EU (International),3.3,13500,Low
+DBS-202998,School of Business,Non-EU (International),3.76,13500,Low
+DBS-202999,Department of Computing,Non-EU (International),3.2,13500,Low
+DBS-203000,Department of Computing,Non-EU (International),2.77,13500,Medium
+DBS-203001,School of Law,EU / Irish,2.86,7500,Low
+DBS-203002,Arts & Social Science,EU / Irish,3.36,7500,Low
+DBS-203003,Department of Computing,Non-EU (International),2.81,13500,Low
+DBS-203004,Department of Computing,Non-EU (International),3.12,13500,Low
+DBS-203005,School of Business,Non-EU (International),3.16,13500,Low
+DBS-203006,School of Business,EU / Irish,2.97,7500,Low
+DBS-203007,School of Law,Non-EU (International),2.27,13500,High
+DBS-203008,Department of Computing,EU / Irish,2.49,7500,Medium
+DBS-203009,Arts & Social Science,EU / Irish,2.37,7500,Medium
+DBS-203010,School of Law,Non-EU (International),3.94,13500,Low
+DBS-203011,Department of Computing,Non-EU (International),2.87,13500,Low
+DBS-203012,Arts & Social Science,EU / Irish,3.43,7500,Low
+DBS-203013,Arts & Social Science,EU / Irish,2.31,7500,Medium
+DBS-203014,Department of Computing,Non-EU (International),2.79,13500,Medium
+DBS-203015,Department of Computing,Non-EU (International),3.3,13500,Low
+DBS-203016,School of Business,EU / Irish,3.09,7500,Low
+DBS-203017,School of Business,Non-EU (International),3.69,13500,Low
+DBS-203018,Department of Computing,Non-EU (International),3.67,13500,Low
+DBS-203019,School of Business,EU / Irish,2.23,7500,High
+DBS-203020,Arts & Social Science,EU / Irish,2.45,7500,Medium
+DBS-203021,School of Law,EU / Irish,3.68,7500,Low
+DBS-203022,Arts & Social Science,Non-EU (International),3.14,13500,Low
+DBS-203023,School of Business,Non-EU (International),2.46,13500,Medium
+DBS-203024,Department of Computing,EU / Irish,3.85,7500,Low
+DBS-203025,School of Business,EU / Irish,3.53,7500,Low
+DBS-203026,School of Business,Non-EU (International),2.94,13500,Low
+DBS-203027,School of Law,Non-EU (International),4.0,13500,Low
+DBS-203028,Department of Computing,Non-EU (International),2.97,13500,Low
+DBS-203029,School of Business,EU / Irish,3.0,7500,Low
+DBS-203030,Department of Computing,Non-EU (International),3.47,13500,Low
+DBS-203031,School of Business,Non-EU (International),3.06,13500,Low
+DBS-203032,School of Business,EU / Irish,3.56,7500,Low
+DBS-203033,Department of Computing,Non-EU (International),3.27,13500,Low
+DBS-203034,Department of Computing,Non-EU (International),3.65,13500,Low
+DBS-203035,School of Business,Non-EU (International),2.58,13500,Medium
+DBS-203036,Arts & Social Science,EU / Irish,2.79,7500,Medium
+DBS-203037,School of Law,EU / Irish,4.0,7500,Low
+DBS-203038,Department of Computing,Non-EU (International),3.18,13500,Low
+DBS-203039,Department of Computing,Non-EU (International),3.28,13500,Low
+DBS-203040,School of Law,Non-EU (International),3.65,13500,Low
+DBS-203041,School of Business,Non-EU (International),3.69,13500,Low
+DBS-203042,School of Business,Non-EU (International),3.25,13500,Low
+DBS-203043,Arts & Social Science,EU / Irish,2.72,7500,Medium
+DBS-203044,Arts & Social Science,EU / Irish,3.26,7500,Low
+DBS-203045,Department of Computing,Non-EU (International),3.31,13500,Low
+DBS-203046,School of Law,EU / Irish,3.69,7500,Low
+DBS-203047,School of Law,Non-EU (International),2.49,13500,Medium
+DBS-203048,School of Law,EU / Irish,3.02,7500,Low
+DBS-203049,Department of Computing,EU / Irish,3.16,7500,Low
+DBS-203050,School of Business,EU / Irish,3.9,7500,Low
+DBS-203051,School of Business,EU / Irish,2.68,7500,Medium
+DBS-203052,School of Business,EU / Irish,3.92,7500,Low
+DBS-203053,Department of Computing,Non-EU (International),3.6,13500,Low
+DBS-203054,School of Business,Non-EU (International),2.0,13500,High
+DBS-203055,School of Business,EU / Irish,4.0,7500,Low
+DBS-203056,School of Business,EU / Irish,3.61,7500,Low
+DBS-203057,Department of Computing,Non-EU (International),4.0,13500,Low
+DBS-203058,School of Law,Non-EU (International),3.48,13500,Low
+DBS-203059,School of Business,Non-EU (International),3.24,13500,Low
+DBS-203060,School of Business,Non-EU (International),2.72,13500,Medium
+DBS-203061,Department of Computing,EU / Irish,2.96,7500,Low
+DBS-203062,School of Business,EU / Irish,3.19,7500,Low
+DBS-203063,School of Business,Non-EU (International),3.8,13500,Low
+DBS-203064,Department of Computing,EU / Irish,2.61,7500,Medium
+DBS-203065,School of Business,Non-EU (International),2.99,13500,Low
+DBS-203066,School of Business,Non-EU (International),2.8,13500,Low
+DBS-203067,Department of Computing,EU / Irish,3.26,7500,Low
+DBS-203068,Arts & Social Science,Non-EU (International),3.21,13500,Low
+DBS-203069,School of Business,Non-EU (International),3.78,13500,Low
+DBS-203070,Arts & Social Science,Non-EU (International),3.12,13500,Low
+DBS-203071,School of Business,EU / Irish,3.12,7500,Low
+DBS-203072,Department of Computing,EU / Irish,2.48,7500,Medium
+DBS-203073,School of Law,EU / Irish,2.75,7500,Medium
+DBS-203074,School of Law,EU / Irish,2.76,7500,Medium
+DBS-203075,Department of Computing,Non-EU (International),3.24,13500,Low
+DBS-203076,Department of Computing,EU / Irish,3.42,7500,Low
+DBS-203077,School of Business,EU / Irish,3.31,7500,Low
+DBS-203078,School of Business,Non-EU (International),3.58,13500,Low
+DBS-203079,School of Business,EU / Irish,4.0,7500,Low
+DBS-203080,Department of Computing,Non-EU (International),2.7,13500,Medium
+DBS-203081,Department of Computing,Non-EU (International),3.92,13500,Low
+DBS-203082,Department of Computing,Non-EU (International),3.38,13500,Low
+DBS-203083,School of Business,EU / Irish,3.91,7500,Low
+DBS-203084,School of Business,Non-EU (International),2.81,13500,Low
+DBS-203085,School of Business,EU / Irish,2.59,7500,Medium
+DBS-203086,School of Business,Non-EU (International),3.22,13500,Low
+DBS-203087,School of Law,Non-EU (International),2.32,13500,Medium
+DBS-203088,Department of Computing,EU / Irish,3.71,7500,Low
+DBS-203089,Arts & Social Science,Non-EU (International),2.5,13500,Medium
+DBS-203090,Department of Computing,Non-EU (International),2.75,13500,Medium
+DBS-203091,Department of Computing,Non-EU (International),3.07,13500,Low
+DBS-203092,School of Business,Non-EU (International),3.18,13500,Low
+DBS-203093,School of Business,Non-EU (International),2.39,13500,Medium
+DBS-203094,School of Law,EU / Irish,3.65,7500,Low
+DBS-203095,Arts & Social Science,EU / Irish,3.4,7500,Low
+DBS-203096,School of Business,EU / Irish,3.71,7500,Low
+DBS-203097,Department of Computing,Non-EU (International),3.17,13500,Low
+DBS-203098,School of Business,Non-EU (International),3.17,13500,Low
+DBS-203099,School of Law,Non-EU (International),3.02,13500,Low
+DBS-203100,School of Business,EU / Irish,2.71,7500,Medium
+DBS-203101,School of Business,Non-EU (International),2.43,13500,Medium
+DBS-203102,Department of Computing,EU / Irish,2.55,7500,Medium
+DBS-203103,Department of Computing,Non-EU (International),2.02,13500,High
+DBS-203104,Arts & Social Science,Non-EU (International),3.14,13500,Low
+DBS-203105,School of Business,Non-EU (International),3.05,13500,Low
+DBS-203106,School of Law,Non-EU (International),2.77,13500,Medium
+DBS-203107,School of Business,EU / Irish,3.6,7500,Low
+DBS-203108,School of Business,Non-EU (International),3.11,13500,Low
+DBS-203109,Department of Computing,Non-EU (International),3.1,13500,Low
+DBS-203110,School of Business,Non-EU (International),3.09,13500,Low
+DBS-203111,Department of Computing,Non-EU (International),3.51,13500,Low
+DBS-203112,School of Business,Non-EU (International),2.57,13500,Medium
+DBS-203113,School of Business,EU / Irish,2.95,7500,Low
+DBS-203114,School of Business,EU / Irish,3.13,7500,Low
+DBS-203115,Arts & Social Science,EU / Irish,3.36,7500,Low
+DBS-203116,School of Business,Non-EU (International),2.63,13500,Medium
+DBS-203117,Department of Computing,EU / Irish,3.03,7500,Low
+DBS-203118,Department of Computing,Non-EU (International),2.99,13500,Low
+DBS-203119,School of Business,Non-EU (International),3.85,13500,Low
+DBS-203120,School of Business,Non-EU (International),2.79,13500,Medium
+DBS-203121,Department of Computing,EU / Irish,2.95,7500,Low
+DBS-203122,Department of Computing,Non-EU (International),3.32,13500,Low
+DBS-203123,School of Business,Non-EU (International),3.7,13500,Low
+DBS-203124,Department of Computing,EU / Irish,2.42,7500,Medium
+DBS-203125,School of Business,EU / Irish,2.99,7500,Low
+DBS-203126,School of Law,Non-EU (International),2.81,13500,Low
+DBS-203127,School of Business,EU / Irish,2.0,7500,High
+DBS-203128,School of Law,EU / Irish,2.36,7500,Medium
+DBS-203129,School of Business,EU / Irish,3.19,7500,Low
+DBS-203130,Arts & Social Science,Non-EU (International),3.09,13500,Low
+DBS-203131,School of Business,Non-EU (International),3.39,13500,Low
+DBS-203132,Department of Computing,Non-EU (International),3.09,13500,Low
+DBS-203133,School of Business,EU / Irish,2.63,7500,Medium
+DBS-203134,Department of Computing,Non-EU (International),2.41,13500,Medium
+DBS-203135,Department of Computing,Non-EU (International),2.29,13500,High
+DBS-203136,School of Law,Non-EU (International),2.77,13500,Medium
+DBS-203137,Department of Computing,EU / Irish,3.62,7500,Low
+DBS-203138,School of Business,Non-EU (International),4.0,13500,Low
+DBS-203139,Department of Computing,Non-EU (International),2.8,13500,Low
+DBS-203140,Department of Computing,Non-EU (International),3.12,13500,Low
+DBS-203141,School of Business,Non-EU (International),2.72,13500,Medium
+DBS-203142,Department of Computing,Non-EU (International),2.92,13500,Low
+DBS-203143,School of Business,EU / Irish,3.19,7500,Low
+DBS-203144,Arts & Social Science,Non-EU (International),2.43,13500,Medium
+DBS-203145,School of Business,Non-EU (International),2.61,13500,Medium
+DBS-203146,Department of Computing,EU / Irish,3.69,7500,Low
+DBS-203147,School of Business,EU / Irish,3.46,7500,Low
+DBS-203148,School of Business,Non-EU (International),3.6,13500,Low
+DBS-203149,Department of Computing,EU / Irish,2.72,7500,Medium
+DBS-203150,School of Business,EU / Irish,3.76,7500,Low
+DBS-203151,Department of Computing,Non-EU (International),3.38,13500,Low
+DBS-203152,School of Business,Non-EU (International),2.78,13500,Medium
+DBS-203153,Arts & Social Science,Non-EU (International),3.56,13500,Low
+DBS-203154,Department of Computing,Non-EU (International),3.37,13500,Low
+DBS-203155,School of Business,EU / Irish,3.64,7500,Low
+DBS-203156,Arts & Social Science,EU / Irish,2.58,7500,Medium
+DBS-203157,Department of Computing,Non-EU (International),2.12,13500,High
+DBS-203158,Arts & Social Science,EU / Irish,2.99,7500,Low
+DBS-203159,School of Law,Non-EU (International),2.96,13500,Low
+DBS-203160,School of Business,Non-EU (International),3.02,13500,Low
+DBS-203161,School of Law,Non-EU (International),3.24,13500,Low
+DBS-203162,School of Law,Non-EU (International),3.43,13500,Low
+DBS-203163,School of Business,Non-EU (International),3.69,13500,Low
+DBS-203164,Arts & Social Science,Non-EU (International),3.3,13500,Low
+DBS-203165,School of Law,EU / Irish,2.77,7500,Medium
+DBS-203166,Department of Computing,Non-EU (International),3.25,13500,Low
+DBS-203167,Department of Computing,Non-EU (International),3.95,13500,Low
+DBS-203168,School of Business,Non-EU (International),3.48,13500,Low
+DBS-203169,Department of Computing,Non-EU (International),3.29,13500,Low
+DBS-203170,School of Business,Non-EU (International),3.0,13500,Low
+DBS-203171,School of Law,EU / Irish,2.67,7500,Medium
+DBS-203172,Department of Computing,Non-EU (International),2.5,13500,Medium
+DBS-203173,School of Business,Non-EU (International),3.32,13500,Low
+DBS-203174,Department of Computing,EU / Irish,2.71,7500,Medium
+DBS-203175,Arts & Social Science,EU / Irish,3.42,7500,Low
+DBS-203176,School of Business,EU / Irish,3.46,7500,Low
+DBS-203177,Arts & Social Science,EU / Irish,2.91,7500,Low
+DBS-203178,Department of Computing,Non-EU (International),3.21,13500,Low
+DBS-203179,School of Business,EU / Irish,3.57,7500,Low
+DBS-203180,Department of Computing,EU / Irish,2.34,7500,Medium
+DBS-203181,School of Law,EU / Irish,3.73,7500,Low
+DBS-203182,Department of Computing,Non-EU (International),2.82,13500,Low
+DBS-203183,Department of Computing,Non-EU (International),3.19,13500,Low
+DBS-203184,Department of Computing,Non-EU (International),3.61,13500,Low
+DBS-203185,School of Business,Non-EU (International),3.4,13500,Low
+DBS-203186,Department of Computing,EU / Irish,3.01,7500,Low
+DBS-203187,School of Law,Non-EU (International),2.87,13500,Low
+DBS-203188,School of Law,Non-EU (International),2.53,13500,Medium
+DBS-203189,School of Business,EU / Irish,3.0,7500,Low
+DBS-203190,School of Business,EU / Irish,3.86,7500,Low
+DBS-203191,Arts & Social Science,Non-EU (International),3.42,13500,Low
+DBS-203192,Department of Computing,EU / Irish,3.71,7500,Low
+DBS-203193,School of Business,EU / Irish,3.39,7500,Low
+DBS-203194,School of Law,EU / Irish,4.0,7500,Low
+DBS-203195,School of Business,EU / Irish,3.87,7500,Low
+DBS-203196,School of Business,EU / Irish,3.17,7500,Low
+DBS-203197,School of Business,Non-EU (International),2.22,13500,High
+DBS-203198,School of Business,EU / Irish,3.36,7500,Low
+DBS-203199,Department of Computing,Non-EU (International),2.83,13500,Low

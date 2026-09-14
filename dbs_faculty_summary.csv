@@ -1,0 +1,9 @@
+Faculty,Residency,Student_Count,Avg_GPA,Total_Tuition_Revenue
+Arts & Social Science,EU / Irish,30,3.1,225000
+Arts & Social Science,Non-EU (International),32,3.14,432000
+Department of Computing,EU / Irish,77,3.06,577500
+Department of Computing,Non-EU (International),110,3.13,1485000
+School of Business,EU / Irish,119,3.17,892500
+School of Business,Non-EU (International),149,3.15,2011500
+School of Law,EU / Irish,38,3.14,285000
+School of Law,Non-EU (International),45,3.08,607500
